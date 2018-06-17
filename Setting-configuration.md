@@ -20,7 +20,7 @@ In the same location as jar file create application.properties and add:
 `configuration.projectName=Spring and Spring Boot`
 
 Run in command line:
-`java -jar springboot-configuration-0.0.1-SAPSHOT.jar`
+`java -jar springboot-configuration-0.0.1-SNAPSHOT.jar`
 
 **_Result:_**
 > `configurationProjectProperties.projectName: Spring and Spring Boot` <br/>
@@ -29,8 +29,10 @@ Run in command line:
 
 ## 4. Override jar configuration via export
 In command line:
-> `export CONFIGURATION_PROJECTNAME=Spring`
-> `java -jar springboot-configuration-0.0.1-SAPSHOT.jar`
+
+`export CONFIGURATION_PROJECTNAME=Spring`
+
+`java -jar springboot-configuration-0.0.1-SNAPSHOT.jar`
 
 **_Result:_**
 > `configurationProjectProperties.projectName: Spring` <br/>

@@ -21,3 +21,8 @@ In the same location as jar file create application.properties and add:
 
 Run in command line:
 `java -jar springboot-configuration-0.0.1-SAPSHOT.jar`
+
+_Result:_
+`configurationProjectProperties.projectName: Spring and Spring Boot` <br/>
+`setting project name: Spring and Spring Boot` <br/>
+`setting environment: Spring and Spring Boot` <br/>

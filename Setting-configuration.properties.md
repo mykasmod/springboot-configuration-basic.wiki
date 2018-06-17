@@ -1,4 +1,4 @@
-## 1. Via Injections 
+## 1. Via Injections & from application.yml
 See commits: https://github.com/mykasmod/springboot-configuration-basic/tree/c755f40e1e4b07722201c57b883b686363f9b249
 
 > **Result:**

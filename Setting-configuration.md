@@ -26,3 +26,13 @@ Run in command line:
 > `configurationProjectProperties.projectName: Spring and Spring Boot` <br/>
 > `setting project name: Spring and Spring Boot` <br/>
 > `setting environment: Spring and Spring Boot` <br/>
+
+## 4. Override jar configuration via export
+In command line:
+> `export CONFIGURATION_PROJECTNAME=Spring`
+> `java -jar springboot-configuration-0.0.1-SAPSHOT.jar`
+
+**_Result:_**
+> `configurationProjectProperties.projectName: Spring` <br/>
+> `setting project name: Spring` <br/>
+> `setting environment: Spring` <br/>
